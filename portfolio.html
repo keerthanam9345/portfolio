@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keerthana M - Portfolio</title>
+<style>
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f0f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #4B0082, #8A2BE2);
+    color: #fff;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #6a0dad;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #4B0082;
+    border-radius: 5px;
+}
+
+/* Section styling */
+section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Card style for sections */
+.card {
+    background-color: #fff;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+
+section h2 {
+    color: #4B0082;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #8A2BE2;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background-color: #e0d4f7;
+    color: #4B0082;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin: 5px 5px 5px 0;
+    font-size: 0.9rem;
+}
+
+/* Lists */
+ul {
+    list-style-type: none;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Contact links */
+.contact a {
+    color: #4B0082;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #4B0082;
+    color: #fff;
+    margin-top: 20px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+    nav a {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Keerthana M</h1>
+    <p>Computer Science Student | Web Developer | HTML & CSS Enthusiast</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="card">
+    <h2>About Me</h2>
+    <p>Motivated 2nd-year Computer Science Engineering student with a strong interest in web development. Hands-on experience in building UI components using HTML and CSS, and programming logic. Actively practicing to improve skills daily.</p>
+</section>
+
+<section id="skills" class="card">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>HTML (Basics)</span>
+        <span>CSS (Basics)</span>
+        <span>C (Intermediate)</span>
+        <span>Python (Basics)</span>
+        <span>Teamwork</span>
+        <span>Adaptability</span>
+        <span>Communication</span>
+    </div>
+</section>
+
+<section id="education" class="card">
+    <h2>Education</h2>
+    <ul>
+        <li><strong>B.E Computer Science Engineering</strong> - Bannari Amman Institute of Technology, Sathyamangalam (2024–2028) | CGPA: 7.2</li>
+        <li><strong>12th - Adhiyaman Matric HR Sec School, Uthangarai</strong> | Percentage: 85%</li>
+        <li><strong>10th - Sri Bala Vidhya Matric HR Sec School, Kallavi</strong> | Percentage: 87%</li>
+    </ul>
+</section>
+
+<section id="projects" class="card">
+    <h2>Projects</h2>
+    <ul>
+        <li><strong>Login Page UI (HTML & CSS)</strong> - Designed a sign-in and first-time user interface. Focused on layout, alignment, and responsive design.</li>
+        <li><strong>Navbar (HTML & CSS)</strong> - Built a responsive navigation bar with consistent spacing, alignment, and visual hierarchy.</li>
+    </ul>
+</section>
+
+<section id="achievements" class="card">
+    <h2>Achievements & Learning</h2>
+    <ul>
+        <li>Participated in TN Skills</li>
+        <li>Practiced LeetCode</li>
+        <li>Improving programming logic daily</li>
+        <li>Dedicated 3+ hours/day for learning</li>
+        <li>Member of NSS - BIT, actively participating in social service</li>
+    </ul>
+</section>
+
+<section id="contact" class="card">
+    <h2>Contact</h2>
+    <ul class="contact">
+        <li>Phone: +9345831756</li>
+        <li>Email: <a href="mailto:keerthanam.cs24@bitsathy.ac.in">keerthanam.cs24@bitsathy.ac.in</a></li>
+        
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/keerthanam-1a066238a" target="_blank">linkedin.com/in/keerthanam</a></li>
+        <li>LeetCode: <a href="https://leetcode.com/u/keerthanam9345" target="_blank">leetcode.com/u/keerthanam9345</a></li>
+    </ul>
+</section>
+
+<footer>
+    &copy; 2025 Keerthana M.
+</footer>
+
+</body>
+</html>
